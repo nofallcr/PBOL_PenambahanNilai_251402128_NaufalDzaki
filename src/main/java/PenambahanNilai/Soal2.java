@@ -1,4 +1,4 @@
-package PACKAGE_NAME;
+package PenambahanNilai;
 
 public class Soal2 {
 }
