@@ -5,7 +5,7 @@ package PenambahanNilai;
 import java.util.Scanner;
 
 // Mendefinisikan class utama dengan nama Soal1 sesuai nama file agar dapat dijalankan oleh Java
-public class Soal1 {
+public class Soal1NMD {
 
     // Menyimpan harga kopi sebagai konstanta agar nilainya tetap, konsisten, dan tidak berubah saat program berjalan
     public static final int HARGA_KOPI = 5000;

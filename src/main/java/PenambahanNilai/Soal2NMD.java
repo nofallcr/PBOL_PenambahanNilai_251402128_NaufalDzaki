@@ -2,10 +2,9 @@
 package PenambahanNilai;
 
 // Mengimpor class Scanner untuk kebutuhan pembacaan input pengguna (saat ini belum terpakai karena nilai sudah ditentukan langsung di dalam array)
-import java.util.Scanner;
 
 // Mendefinisikan class utama bernama Soal2 sesuai nama file agar dapat dikenali dan dijalankan oleh Java
-public class Soal2 {
+public class Soal2NMD {
     // Titik awal eksekusi program yang pertama kali dipanggil Java saat file dijalankan
     public static void main(String[] args) {
 

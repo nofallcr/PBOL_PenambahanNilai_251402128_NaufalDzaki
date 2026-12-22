@@ -2,10 +2,9 @@
 package PenambahanNilai;
 
 // Mengimpor pustaka Scanner untuk membaca input (saat ini belum terpakai karena durasi jam parkir sudah ditentukan langsung)
-import java.util.Scanner;
 
 // Mendefinisikan class utama bernama Soal3 agar sesuai dengan nama file Java
-public class Soal3 {
+public class Soal3NMD {
 
     // Membungkus logika perhitungan dan eksekusi parkir kampus ke dalam class ParkirKampus
     public class ParkirKampus {
